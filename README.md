@@ -1,4 +1,4 @@
-# IoT indoor air-quality forecasting
+# IoT Indoor Air Quality Forecasting
 
 [![CI](https://github.com/maryam843/iot-indoor-air-quality-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/maryam843/iot-indoor-air-quality-forecasting/actions/workflows/ci.yml)
 
