@@ -12,6 +12,8 @@ Can a low-cost sensor give useful early warning of changes in indoor air? I buil
 
 ![The sensor node connected to a PC showing the live dashboard](iot/images/device.jpg)
 
+![Arduino IoT Cloud dashboard with value widgets and live charts](iot/images/dashboard.png)
+
 **Tools:** Python, pandas, scikit-learn, statsmodels, Prophet, PyTorch, Pyro, Arduino C++, Arduino IoT Cloud, pytest, GitHub Actions
 
 ## Data
